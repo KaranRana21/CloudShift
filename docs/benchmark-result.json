@@ -1,0 +1,14 @@
+{
+  "synthetic_jobs": 100,
+  "artifact_bytes": 65536,
+  "total_snapshot_bytes": 6553600,
+  "stage_attempts": 101,
+  "audit_events": 402,
+  "audit_chain_valid": true,
+  "seed_seconds": 0.0138,
+  "stage_seconds": 0.043,
+  "cutover_seconds": 0.0936,
+  "rollback_seconds": 0.2364,
+  "stage_jobs_per_second": 2327.07,
+  "note": "SQLite local process; includes one deterministic corruption and retry; not AWS or production throughput"
+}

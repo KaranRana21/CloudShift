@@ -1,0 +1,17 @@
+test_approve_cutover_rollback (test_engine.MigrationTest.test_approve_cutover_rollback) ... ok
+test_audit_database_guards_and_tamper (test_engine.MigrationTest.test_audit_database_guards_and_tamper) ... ok
+test_batch_dependency_order_and_replay (test_engine.MigrationTest.test_batch_dependency_order_and_replay) ... ok
+test_checksum_tamper_prevents_cutover (test_engine.MigrationTest.test_checksum_tamper_prevents_cutover) ... ok
+test_concurrent_duplicate_is_once (test_engine.MigrationTest.test_concurrent_duplicate_is_once) ... ok
+test_failure_retry_and_dependency (test_engine.MigrationTest.test_failure_retry_and_dependency) ... ok
+test_http_contract (test_engine.MigrationTest.test_http_contract) ... ok
+test_bad_source_hash (test_worker.WorkerTest.test_bad_source_hash) ... ok
+test_reject_path_traversal (test_worker.WorkerTest.test_reject_path_traversal) ... ok
+test_replay_tamper (test_worker.WorkerTest.test_replay_tamper) ... ok
+test_reuse_different_snapshot (test_worker.WorkerTest.test_reuse_different_snapshot) ... ok
+test_stage_idempotent_replay (test_worker.WorkerTest.test_stage_idempotent_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.557s
+
+OK
