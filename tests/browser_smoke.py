@@ -25,7 +25,7 @@ def main():
                 expect(page.locator('.job')).to_have_count(12)
                 page.get_by_role('button',name='Stage eligible jobs').click()
                 expect(page.locator('#message')).to_contain_text('9 jobs processed')
-                expect(page.locator('.job').filter(has_text='site-002')).to_contain_text('FAILED')
+                expect(page.locator('.job').filter(has=page.get_by_text('Demo tenant 002 · site-002',exact=True))).to_contain_text('FAILED')
                 page.get_by_role('button',name='Stage eligible jobs').click()
                 expect(page.locator('#message')).to_contain_text('4 jobs processed')
                 root=page.locator('.job').filter(has_text='Demo tenant 001')
