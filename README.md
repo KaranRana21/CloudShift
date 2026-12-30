@@ -43,7 +43,7 @@ python -m playwright install chromium
 python tests/browser_smoke.py
 ```
 
-Actual execution evidence: [benchmark](docs/benchmark-result.json), [verification](docs/verification.md). CI configuration included, but hosted CI has not run. No claim of measured production or cloud throughput.
+Actual execution evidence: [benchmark](docs/benchmark-result.json), [original local verification](docs/verification.md). [Hosted CI at 9fd5199](https://github.com/KaranRana21/CloudShift/actions/runs/52564794397) passed unit/integration tests, the Chromium acceptance workflow, and Terraform init/validate. No AWS resources were provisioned; no claim of measured production or cloud throughput.
 
 ## API
 
